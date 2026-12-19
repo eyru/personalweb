@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>何瑞程 · 听力与言语康复学 | He Ruicheng</title>
-<meta name="description" content="何瑞程 — 北京语言大学海南国际学院，听力与言语康复学。研究方向：助听器与耳机的 AI 辅助降噪。">
+<meta name="description" content="何瑞程 — 北京语言大学海南国际学院听力与言语康复学本科生。研究兴趣：流式语音前端、汉语识别纠错边界与听力学工程化；独立开发 Hearizon Sync，发起析言谛听。">
 <script>document.documentElement.className += ' js';</script>
 <style>
 /* ============================================================
@@ -317,6 +317,20 @@ ul.bul li strong{color:var(--ink); font-weight:650}
 }
 
 /* ============================================================
+   认证网格
+   ============================================================ */
+.certs{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+@media (max-width:760px){ .certs{grid-template-columns:1fr} }
+.cert{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r-md);
+  padding:16px 18px; box-shadow:var(--shadow-sm); transition:.24s var(--ease);
+}
+.cert:hover{box-shadow:var(--shadow-md); border-color:color-mix(in srgb,var(--accent) 22%, var(--line))}
+.cert h4{font-size:14px; font-weight:650; letter-spacing:-.005em; line-height:1.45}
+.cert .when{margin-top:9px; display:inline-block}
+@media (max-width:860px){ .nav-links a{padding:5px 6px; font-size:12px} }
+
+/* ============================================================
    滚动入场
    ============================================================ */
 .reveal{opacity:0; transform:translateY(14px)}
@@ -391,12 +405,14 @@ html:not(.js) [data-lang="en"]{display:none !important}
     <a class="nav-brand" href="#top">
       <span data-lang="zh">何瑞程</span><span data-lang="en">He Ruicheng</span><span class="dot">.</span>
     </a>
-    <div class="nav-links">
+        <div class="nav-links">
       <a href="#education"><span data-lang="zh">教育</span><span data-lang="en">Education</span></a>
       <a href="#projects"><span data-lang="zh">项目</span><span data-lang="en">Projects</span></a>
-      <a href="#skills"><span data-lang="zh">技能</span><span data-lang="en">Skills</span></a>
+      <a href="#publications"><span data-lang="zh">论文</span><span data-lang="en">Papers</span></a>
       <a href="#awards"><span data-lang="zh">获奖</span><span data-lang="en">Awards</span></a>
-      <a href="#research"><span data-lang="zh">研究兴趣</span><span data-lang="en">Research</span></a>
+      <a href="#certifications"><span data-lang="zh">认证</span><span data-lang="en">Certs</span></a>
+      <a href="#research"><span data-lang="zh">研究</span><span data-lang="en">Research</span></a>
+      <a href="#venture"><span data-lang="zh">创业</span><span data-lang="en">Venture</span></a>
     </div>
     <div class="lang">
       <button id="btn-zh" class="on" onclick="setLang('zh')">中文</button>
@@ -411,42 +427,47 @@ html:not(.js) [data-lang="en"]{display:none !important}
   <div class="hero-grid"></div>
   <div class="hero-in">
     <div class="eyebrow">
-      <span data-lang="zh">听力与言语康复学 · 大一在读</span>
-      <span data-lang="en">Hearing &amp; Speech Rehabilitation · Year 1</span>
+      <span data-lang="zh">听力与言语康复学 · 本科一年级在读</span>
+      <span data-lang="en">Hearing &amp; Speech Rehabilitation · Year 1 Undergraduate</span>
     </div>
     <h1>
       <span data-lang="zh">何瑞程</span><span data-lang="en">He Ruicheng</span><span class="accent">.</span>
     </h1>
     <div class="hero-role">
-      <span data-lang="zh">助听器与耳机的 AI 辅助降噪</span>
-      <span data-lang="en">AI-Assisted Noise Reduction for Hearing Aids &amp; Earphones</span>
+      <span data-lang="zh">声学前端与语音交互 · 听力与言语康复学</span>
+      <span data-lang="en">Speech Front-End, Voice Interaction &amp; Hearing Science</span>
     </div>
     <div class="hero-org">
       <span data-lang="zh">北京语言大学 · 海南国际学院</span>
       <span data-lang="en">Beijing Language and Culture University · Hainan International College</span>
     </div>
     <p class="hero-bio" data-lang="zh">
-      听力与言语康复学专业本科生，研究兴趣在<strong>助听器与耳机的 AI 辅助降噪</strong>。
-      具备信息学竞赛（OI）背景，熟悉 C++ 与算法设计；正在系统自学线性代数、信号与系统，
-      并独立实现了两套语音前端引擎（降噪增益与流式切句）。
+      听力与言语康复学本科生。已以独立作者向 <strong>Speech Communication</strong>（Elsevier，CCF-C / SCI Q2）提交研究论文并完成一轮修改；
+      独立开发 Windows 实时字幕翻译软件 <strong>Hearizon Sync v3.0.0</strong> 及其 MIT 开源音频前端；
+      作为队长带领五人团队完成离线可打断语音坐席系统 <strong>言枢 LinguaNexus v3.0.0</strong>；发起析言谛听（海南经济特区）科技有限公司。
     </p>
     <p class="hero-bio" data-lang="en">
-      Undergraduate in Hearing and Speech Rehabilitation, with research interests in
-      <strong>AI-assisted noise reduction for hearing aids and earphones</strong>.
-      Background in competitive programming (C++ and algorithm design); currently
-      self-studying linear algebra and signals &amp; systems, and has independently
-      built two speech front-end engines (noise-suppression gain and streaming segmentation).
+      Undergraduate in Hearing and Speech Rehabilitation. Submitted a research paper as sole author to
+      <strong>Speech Communication</strong> (Elsevier, CCF-C / SCI Q2) and completed a first revision;
+      independently built the Windows live captioning app <strong>Hearizon Sync v3.0.0</strong> and its MIT-licensed audio front ends;
+      led a five-person team as captain to deliver the offline, interruptible voice-agent system
+      <strong>LinguaNexus v3.0.0</strong>; founder of Xiyan Diting (Hainan) Technology Co., Ltd.
     </p>
     <div class="cta">
-      <a class="chip" href="mailto:hrcsnowfly@outlook.com">
+      <a class="chip" href="mailto:hrc3788@foxmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-        hrcsnowfly@outlook.com
+        hrc3788@foxmail.com
       </a>
       <a class="chip" href="https://github.com/eyru" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
         github.com/eyru
       </a>
+      <a class="chip" href="#publications">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h6"/></svg>
+        <span data-lang="zh">论文与报告</span><span data-lang="en">Papers &amp; Talks</span>
+      </a>
     </div>
+  </div>
   </div>
   <div class="wave" aria-hidden="true"></div>
 </header>
@@ -467,7 +488,7 @@ html:not(.js) [data-lang="en"]{display:none !important}
           <span data-lang="zh">北京语言大学 · 海南国际学院</span>
           <span data-lang="en">Beijing Language and Culture University · Hainan International College</span>
         </h3>
-        <span class="when"><span data-lang="zh">2026 – 2030（预计）</span><span data-lang="en">2026 – 2030 (expected)</span></span>
+        <span class="when"><span data-lang="zh">2026.09 – 2030.06（预计）</span><span data-lang="en">Sep 2026 – Jun 2030 (expected)</span></span>
       </div>
       <div class="where">
         <span data-lang="zh">听力与言语康复学 · 本科 · 海南陵水</span>
@@ -475,10 +496,10 @@ html:not(.js) [data-lang="en"]{display:none !important}
       </div>
       <div class="body">
         <ul class="bul">
-          <li data-lang="zh"><strong>专业方向</strong>：听觉科学、言语康复、助听器验配与听觉工程。</li>
-          <li data-lang="en"><strong>Core areas</strong>: auditory science, speech rehabilitation, hearing-aid fitting and auditory engineering.</li>
-          <li data-lang="zh"><strong>自学补充</strong>：线性代数、微积分、概率统计、信号与系统（本校培养方案未开设高等数学）。</li>
-          <li data-lang="en"><strong>Self-study supplement</strong>: linear algebra, calculus, probability &amp; statistics, signals and systems.</li>
+          <li data-lang="zh"><strong>中外合作办学</strong>：美方学位为 B.S. in Speech-Language Pathology（美国言语-语言病理学培养体系，含三甲医院临床实习环节）。</li>
+          <li data-lang="en"><strong>Joint programme</strong>: the U.S. degree is B.S. in Speech-Language Pathology, including clinical placements in tertiary hospitals.</li>
+          <li data-lang="zh"><strong>培养方案</strong>：以临床与言语科学为主，工程数学与信号类课程（线性代数、微积分、概率统计、信号与系统）以自学补齐。</li>
+          <li data-lang="en"><strong>Curriculum</strong>: clinical and speech sciences, with engineering mathematics and signals (linear algebra, calculus, probability &amp; statistics, signals and systems) covered through self-study.</li>
         </ul>
       </div>
     </div>
@@ -492,126 +513,215 @@ html:not(.js) [data-lang="en"]{display:none !important}
         <span data-lang="zh">项目经历</span><span data-lang="en">Projects</span>
       </h2>
     </div>
+
     <div class="card reveal">
       <div class="row">
         <h3>
-          <span data-lang="zh">Hearizon Sync —— 麦克风实时字幕翻译</span>
-          <span data-lang="en">Hearizon Sync — Real-time Speech Captioning &amp; Translation</span>
+          <span data-lang="zh">Hearizon Sync — Windows 实时字幕翻译软件（v3.0.0）</span>
+          <span data-lang="en">Hearizon Sync — Windows Live Captioning &amp; Translation (v3.0.0)</span>
         </h3>
-        <span class="when"><span data-lang="zh">已发布 · v3.0.0</span><span data-lang="en">Released · v3.0.0</span></span>
+        <span class="when"><span data-lang="zh">2026.10 – 至今</span><span data-lang="en">Oct 2026 – present</span></span>
       </div>
       <div class="body">
         <ul class="bul">
-          <li data-lang="zh">面向外教课与英文讲座：<strong>边说边出字</strong>，首字延迟约 0.3 秒，说完整句补上译文，双栏对照呈现。</li>
-          <li data-lang="en">Built for lectures and talks: <strong>live captions as you speak</strong>, ~0.3 s first-word latency, with the translation landing when the sentence ends.</li>
-          <li data-lang="zh">翻译三条独立路线随时切换：本地 <strong>opus-mt</strong>（离线）、<strong>免费在线</strong>（MyMemory，免 Key）、<strong>API</strong>（DeepSeek / 有道智云）。</li>
-          <li data-lang="en">Three switchable translation routes: local <strong>opus-mt</strong> (offline), <strong>free online</strong> (MyMemory, no key), and <strong>paid API</strong> (DeepSeek / Youdao).</li>
-          <li data-lang="zh">v3.0 重写音频前端：增益只对语音段生效、静音段交由噪声门压制，底噪不再随音量一起被放大。</li>
-          <li data-lang="en">v3.0 rewrote the audio front end: gain acts on speech only, silence goes to a noise gate, so the noise floor no longer rides up with volume.</li>
-          <li data-lang="zh">Windows 安装包内置运行时与全部模型，开箱即用；<strong>GPL-3.0 + 商业许可</strong>双许可。</li>
-          <li data-lang="en">Ships as a Windows installer bundling the runtime and all models; dual-licensed <strong>GPL-3.0 + commercial</strong>.</li>
+          <li data-lang="zh">本地离线链路：识别端接入 <strong>SenseVoice / Paraformer</strong>，翻译端为本地引擎，断网可用；发布 NSIS 安装包，内置在线更新（并发分段 + 断点续传）。</li>
+          <li data-lang="en">Fully local pipeline: <strong>SenseVoice / Paraformer</strong> recognition with an on-device translation engine, usable offline; ships as an NSIS installer with built-in online updates (concurrent segmentation and resumable downloads).</li>
+          <li data-lang="zh">自研音频前端并分别 <strong>MIT 开源</strong>：HAE-NSG-Core（响度归一化与降噪）、HAE-VAD-Core（因果约束端点检测），已回灌进主程序。</li>
+          <li data-lang="en">Two in-house audio front ends, each released under <strong>MIT</strong>: HAE-NSG-Core (loudness normalization and noise reduction) and HAE-VAD-Core (causality-constrained endpointing), both integrated back into the app.</li>
+          <li data-lang="zh">源码 7,540 行；软件著作权 V3.0.0 已提交登记；仓库 github.com/eyru。</li>
+          <li data-lang="en">7,540 lines of source; software copyright V3.0.0 filed; repositories at github.com/eyru.</li>
         </ul>
       </div>
       <div class="tags">
-        <span>Python</span><span>SenseVoice</span><span>CTranslate2</span><span>ONNX</span><span>DeepSeek API</span><span>PyInstaller</span><span>GPL-3.0</span>
+        <span>Python</span><span>SenseVoice</span><span>Paraformer</span><span>ONNX</span><span>NSIS</span><span>MIT</span>
       </div>
     </div>
 
     <div class="card reveal">
       <div class="row">
         <h3>
-          <span data-lang="zh">HAE-NSG Core —— 噪声抑制与增益</span>
-          <span data-lang="en">HAE-NSG Core — Noise Suppression &amp; Gain</span>
+          <span data-lang="zh">言枢 LinguaNexus — 离线可打断语音坐席系统（v3.0.0）</span>
+          <span data-lang="en">LinguaNexus — Offline Interruptible Voice-Agent System (v3.0.0)</span>
         </h3>
-        <span class="when"><span data-lang="zh">开源 · MIT</span><span data-lang="en">Open Source · MIT</span></span>
+        <span class="when"><span data-lang="zh">2026.11</span><span data-lang="en">Nov 2026</span></span>
       </div>
       <div class="body">
         <ul class="bul">
-          <li data-lang="zh">不走「先降噪、再放大」：增益与噪声抑制放进<strong>同一个判决</strong>结算，放大倍数只对语音生效，底噪的绝对电平不会因为放大而上升。</li>
-          <li data-lang="en">Not "denoise, then amplify": gain and suppression are settled in <strong>one decision</strong>, so the multiplier acts on speech only and the noise floor never rises with it.</li>
-          <li data-lang="zh">纯 numpy，无模型、无训练、无外部依赖；3 秒音频 0.5–1.5 ms，比 ASR 推理快两到三个数量级。</li>
-          <li data-lang="en">Pure numpy — no model, no training, no dependencies. 0.5–1.5 ms for 3 s of audio, two to three orders of magnitude faster than ASR inference.</li>
+          <li data-lang="zh">五人团队<strong>队长</strong>，负责信号前端与系统集成；以 C0–C9 接口契约拆出 r1_signal / r2_agent / r3_kb / r4_web / r5_rsi 五个可独立替换的模块。</li>
+          <li data-lang="en"><strong>Captain</strong> of a five-person team, responsible for the signal front end and system integration; split the system into five independently replaceable modules (r1_signal / r2_agent / r3_kb / r4_web / r5_rsi) under a C0–C9 interface contract.</li>
+          <li data-lang="zh">时延可自证：首字响应 P50 <strong>374 ms</strong>、P95 <strong>1,530 ms</strong>（赛题门槛 2,000 / 4,000 ms）；两遍识别字错率 0.0393 → <strong>0.0114</strong>。</li>
+          <li data-lang="en">Measured latency: first-token response P50 <strong>374 ms</strong>, P95 <strong>1,530 ms</strong> (challenge thresholds 2,000 / 4,000 ms); two-pass recognition CER 0.0393 → <strong>0.0114</strong>.</li>
+          <li data-lang="zh">双门控打断：以 −18 dB 播放电平估计回声，麦克风信号需高出 6 dB 且持续 200 ms 方判打断；随包模型 326 MiB，vendor 485 MiB，免安装单文件 exe 484 MB。</li>
+          <li data-lang="en">Dual-gated barge-in: echo estimated at −18 dB playback level; the microphone signal must exceed it by 6 dB for 200 ms to trigger. Bundled models 326 MiB, vendor 485 MiB, portable single-file exe 484 MB.</li>
         </ul>
       </div>
       <div class="tags">
-        <span>Python</span><span>NumPy</span><span>DSP</span><span>C++</span>
+        <span>Python</span><span>C++</span><span>VAD</span><span>ASR</span><span>RAG</span><span>WebSocket</span><span>ONNX</span>
       </div>
     </div>
 
     <div class="card reveal">
       <div class="row">
         <h3>
-          <span data-lang="zh">HAE-VAD Core —— 流式语音活动检测与切句</span>
-          <span data-lang="en">HAE-VAD Core — Streaming Voice Activity Detection</span>
+          <span data-lang="zh">智语外呼 — 京东「智语外呼」赛题语音坐席（队长）</span>
+          <span data-lang="en">Zhiyu Outbound — JD “Zhiyu Outbound” Voice-Agent Track (Captain)</span>
         </h3>
-        <span class="when"><span data-lang="zh">开源 · MIT</span><span data-lang="en">Open Source · MIT</span></span>
+        <span class="when"><span data-lang="zh">2026.11</span><span data-lang="en">Nov 2026</span></span>
       </div>
       <div class="body">
         <ul class="bul">
-          <li data-lang="zh">为「切出来的片段还能不能被正确识别」设计，而不是「有没有人说话」：判据因果、门限自适应、边界回补。</li>
-          <li data-lang="en">Designed for "can this segment still be recognised", not "is anyone talking": causal decisions, adaptive thresholds, edge back-fill.</li>
-          <li data-lang="zh">断句点向能量谷底吸附，词首辅音不再被切掉（<em>Spanish</em> 不会被听成 <em>fan</em>）；门限跟随环境噪声，换房间不用重调。</li>
-          <li data-lang="en">Cut points snap to energy minima so word-initial consonants survive (<em>Spanish</em> never becomes <em>fan</em>); the threshold tracks ambient noise, so a new room needs no retuning.</li>
-          <li data-lang="zh">32 KB Python 包（仅依赖 numpy）与 17 KB C++ 单头文件（零依赖）双实现，输出逐位一致。</li>
-          <li data-lang="en">A 32 KB Python package (numpy only) and a 17 KB dependency-free C++ header, bit-identical in output.</li>
+          <li data-lang="zh">将企业方提供的 68 个业务场景、11 组问答、28 条追问建成可解释的<strong>二元字组索引</strong>，只索引「可以念出口」的答案。</li>
+          <li data-lang="en">Built an explainable <strong>bigram index</strong> over the client's 68 business scenarios, 11 QA groups and 28 follow-ups, indexing only answers that can be spoken aloud.</li>
+          <li data-lang="zh">RSI 自进化评分由 23.33 升至 97.76，再修三处缺陷后达 <strong>100.00</strong>（30/30 通过）。</li>
+          <li data-lang="en">RSI self-evolution score rose from 23.33 to 97.76 and reached <strong>100.00</strong> (30/30 passed) after three further fixes.</li>
         </ul>
       </div>
       <div class="tags">
-        <span>Python</span><span>C++17</span><span>NumPy</span><span>Real-time</span>
+        <span>Voice Agent</span><span>Retrieval</span><span>RSI</span><span>Dialogue</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">《叠城》— 游戏叙事设计（天空盒·游戏叙事性创新设计专项赛，静态类）</span>
+          <span data-lang="en">Stacked City — Game Narrative Design (SkyBox Narrative Innovation Contest, Static Entry)</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.12 投稿</span><span data-lang="en">Submitted Dec 2026</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">84 页 / 约 4.8 万字，12 个标准模块齐备；核心是「文化元素四维转译」模型的证据强度阶梯，与 18 个道德判断点的逐项正当理由表。</li>
+          <li data-lang="en">84 pages / ~48,000 Chinese characters, covering all 12 standard modules; centred on the evidence-strength ladder of a four-dimensional cultural-translation model and a table of justifications for 18 moral decision points.</li>
+          <li data-lang="zh">另出 1920×1080 主视觉。</li>
+          <li data-lang="en">Also produced a 1920×1080 key visual.</li>
+        </ul>
+      </div>
+      <div class="tags">
+        <span>Game Narrative</span><span>Worldbuilding</span><span>Cultural Translation</span><span>Key Visual</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">其他工程实践</span>
+          <span data-lang="en">Other Engineering</span>
+        </h3>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">ESP32 声级计（固件 + 上位机 exe，已打包发布）；零依赖 H5 叙事解谜游戏《巴渝声相》；VELO ATLAS 骑行图鉴；Windows HID 键盘灯光驱动（纯 ctypes 实现，无第三方库）。</li>
+          <li data-lang="en">ESP32 sound-level meter (firmware + desktop exe, packaged and released); zero-dependency H5 narrative puzzle game Bayu Soundscape; VELO ATLAS cycling atlas; Windows HID keyboard lighting driver (pure ctypes, no third-party libraries).</li>
+        </ul>
+      </div>
+      <div class="tags">
+        <span>ESP32</span><span>H5</span><span>ctypes</span><span>Windows</span><span>C++</span>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 03 技能 ==================== -->
-  <section id="skills">
+  <!-- ==================== 03 论文 ==================== -->
+  <section id="publications">
     <div class="sec-head">
       <span class="sec-num">03</span>
       <h2 class="sec-title">
-        <span data-lang="zh">技能</span><span data-lang="en">Skills</span>
+        <span data-lang="zh">学术成果</span><span data-lang="en">Publications &amp; Research Output</span>
       </h2>
     </div>
-    <div class="skills">
-      <div class="skill reveal">
-        <h4><span data-lang="zh">编程与算法</span><span data-lang="en">Programming</span></h4>
-        <ul>
-          <li data-lang="zh">C++17（算法与数据结构）</li>
-          <li data-lang="en">C++17 (algorithms &amp; data structures)</li>
-          <li data-lang="zh">Python（NumPy / Matplotlib / PyTorch）</li>
-          <li data-lang="en">Python (NumPy / Matplotlib / PyTorch)</li>
-          <li data-lang="zh">Git 与 GitHub 工作流</li>
-          <li data-lang="en">Git and GitHub workflow</li>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">[独立作者 / 通讯作者] Settling-Invariant Loudness Normalization and Causality-Constrained Endpointing for Streaming Speech-Translation Frontends</span>
+          <span data-lang="en">[ Sole Author / Corresponding Author ] Settling-Invariant Loudness Normalization and Causality-Constrained Endpointing for Streaming Speech-Translation Frontends</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.10 投稿 · 2026.11 修回</span><span data-lang="en">Submitted Oct 2026 · Revised Nov 2026</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh"><strong>Speech Communication</strong>（Elsevier；CCF-C，SCI Q2）；稿号 SPECOM-D-26-00814；14 页 / 9 节 / 12 表 / 2 图 / 34 篇参考文献。论文自两个自研仓库提炼出 5 条可被实验否证的命题，并补做仓库原本没有的实验逐一检验。</li>
+          <li data-lang="en"><strong>Speech Communication</strong> (Elsevier; CCF-C, SCI Q2); manuscript SPECOM-D-26-00814; 14 pages / 9 sections / 12 tables / 2 figures / 34 references. Distils five experimentally falsifiable propositions from two in-house repositories and adds new experiments to test each one.</li>
         </ul>
       </div>
-      <div class="skill reveal">
-        <h4><span data-lang="zh">数学与信号</span><span data-lang="en">Math &amp; Signals</span></h4>
-        <ul>
-          <li data-lang="zh">线性代数（自学中）</li>
-          <li data-lang="en">Linear algebra (self-study)</li>
-          <li data-lang="zh">微积分 / 概率统计（自学中）</li>
-          <li data-lang="en">Calculus / probability &amp; statistics</li>
-          <li data-lang="zh">信号与系统、数字信号处理（自学中）</li>
-          <li data-lang="en">Signals &amp; systems, DSP</li>
+      <div class="tags">
+        <span>Speech Communication</span><span>Elsevier</span><span>CCF-C</span><span>SCI Q2</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">[第一作者] 《流式同传前端的稳态响度漂移与因果端点错位》（中文研究报告）</span>
+          <span data-lang="en">[ First Author ] Settling Loudness Drift and Causal Endpoint Misalignment in Streaming Speech-Translation Front Ends (Chinese research report)</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.10 投稿 · 送审中</span><span data-lang="en">Submitted Oct 2026 · Under review</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh"><strong>《应用声学》</strong>；6,721 字 / 3 表 / 20 篇参考文献；已缴纳审稿费并进入送审流程。</li>
+          <li data-lang="en"><strong>Journal of Applied Acoustics</strong>; 6,721 Chinese characters / 3 tables / 20 references; review fee paid and now under review.</li>
         </ul>
       </div>
-      <div class="skill reveal">
-        <h4><span data-lang="zh">专业领域</span><span data-lang="en">Domain</span></h4>
-        <ul>
-          <li data-lang="zh">听力学基础与助听器验配原理</li>
-          <li data-lang="en">Audiology and hearing-aid fitting</li>
-          <li data-lang="zh">语音增强与降噪算法</li>
-          <li data-lang="en">Speech enhancement &amp; noise reduction</li>
-          <li data-lang="zh">嵌入式音频原型（ESP32 / Raspberry Pi）</li>
-          <li data-lang="en">Embedded audio prototyping</li>
+      <div class="tags">
+        <span>应用声学</span><span>语音前端</span><span>端点检测</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">[独立作者] 《當詞沒有理據——〈釋名〉「論敘指歸」發微》</span>
+          <span data-lang="en">[ Sole Author ] When Words Have No Inherent Justification: A Study of the “Lunxu Zhigui” Chapter of Shiming</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.11 投稿</span><span data-lang="en">Submitted Nov 2026</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh"><strong>《文獻語言學》</strong>；语言学史方向，独立作者；围绕「词无本据」的训诂学论证展开。</li>
+          <li data-lang="en"><strong>Wenxian Yuyanxue</strong> (Studies in Chinese Linguistics and Philology); history of linguistics; a philological argument around the claim that words have no inherent justification.</li>
         </ul>
       </div>
-      <div class="skill reveal">
-        <h4><span data-lang="zh">语言</span><span data-lang="en">Languages</span></h4>
-        <ul>
-          <li data-lang="zh">中文（母语）</li>
-          <li data-lang="en">Chinese (native)</li>
-          <li data-lang="zh">英语（备考雅思中）</li>
-          <li data-lang="en">English (preparing for IELTS)</li>
+      <div class="tags">
+        <span>文献语言学</span><span>训诂学</span><span>语言学史</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">[会议摘要] 《音系约束后处理纠错的效用边界：汉语连续语音识别的四条件对照观察》</span>
+          <span data-lang="en">[ Conference Abstract ] On the Utility Boundary of Phonologically Constrained Post-Processing Correction: A Four-Condition Controlled Study of Mandarin Continuous Speech Recognition</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.12 录用 · 12-19 口头报告</span><span data-lang="en">Accepted Dec 2026 · Talk 19 Dec</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">第五届临床语言学学术研讨会（中国残疾人康复协会语言障碍康复专业委员会 / 北京语言大学 / 山东大学）。36 个样本跨越四类声学条件（安静近讲、白噪声 12 dB、6 dB、远场），测得字错率相对降幅 12 dB 达峰（46.5%）、远场近乎失效（1.9%）。该摘要已录用，并于 2026-12-19 下午作口头报告。</li>
+          <li data-lang="en">The 5th Clinical Linguistics Symposium (China Association of Rehabilitation for Language Disorders / Beijing Language and Culture University / Shandong University). 36 samples across four acoustic conditions (quiet near-field, white noise at 12 dB and 6 dB, far-field); relative CER reduction peaked at 12 dB (46.5%) and nearly vanished in the far-field (1.9%). Accepted and presented as an oral talk on the afternoon of 19 Dec 2026.</li>
         </ul>
+      </div>
+      <div class="tags">
+        <span>临床语言学</span><span>语音识别</span><span>音系约束</span><span>纠错</span>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">《热浪之下，价格信号会失效吗？——海岛城市分时电价的削峰极限》</span>
+          <span data-lang="en">Under the Heatwave, Can Price Signals Still Work? Peak-Shaving Limits of Time-of-Use Electricity Pricing in an Island City</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.11 – 2027.03</span><span data-lang="en">Nov 2026 – Mar 2027</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">第十三届全国大学生能源经济学术创意大赛（研究方法类 ③ 泛能源大数据与人工智能；2026.11 立项，2027.03 提交）。另讨论谷时二次峰与再分配效应。以三亚 2019—2025 年 61,368 个逐时气象时次标定负荷曲线，给出福利最优峰谷比约 1.5∶1，参数扰动 ±30% 时拐点在 1.4—1.6 间稳定；6 图 3 表 9 式，公式为 LaTeX→MathML→OMML 真公式链。</li>
+          <li data-lang="en">13th National College Student Energy Economics Academic Creativity Competition (Methodology track ③: pan-energy big data and AI; approved Nov 2026, submission Mar 2027). Also examines the secondary off-peak peak and redistribution effects. Calibrates load curves with 61,368 hourly weather records from Sanya (2019–2025), deriving a welfare-optimal peak-to-valley ratio of ~1.5:1, stable between 1.4 and 1.6 under ±30% parameter perturbations; 6 figures, 3 tables, 9 equations built as a LaTeX → MathML → OMML chain.</li>
+        </ul>
+      </div>
+      <div class="tags">
+        <span>能源经济</span><span>分时电价</span><span>负荷曲线</span><span>泛能源大数据</span>
       </div>
     </div>
   </section>
@@ -621,7 +731,7 @@ html:not(.js) [data-lang="en"]{display:none !important}
     <div class="sec-head">
       <span class="sec-num">04</span>
       <h2 class="sec-title">
-        <span data-lang="zh">获奖与参赛经历</span><span data-lang="en">Awards &amp; Competitions</span>
+        <span data-lang="zh">竞赛与荣誉</span><span data-lang="en">Honors &amp; Awards</span>
       </h2>
     </div>
     <div class="tl">
@@ -629,15 +739,79 @@ html:not(.js) [data-lang="en"]{display:none !important}
       <div class="tl-item reveal">
         <div class="tl-head">
           <h3>
-            <span data-lang="zh">全国青少年信息学奥林匹克联赛（NOIP）</span>
-            <span data-lang="en">National Olympiad in Informatics in Provinces (NOIP)</span>
+            <span data-lang="zh">创见黎安 FC-OPC Next iCreate 内容创作大赛 ·「人生有数」赛道 — 优秀奖</span>
+            <span data-lang="en">Chuangjian Li'an FC-OPC Next iCreate Content Competition · “Life in Numbers” Track — Excellence Award</span>
           </h3>
-          <span class="tl-badge">2024</span>
+          <span class="tl-badge">2026.12</span>
         </div>
         <div class="body">
           <ul class="bul">
-            <li data-lang="zh">NOIP 2024 参赛。</li>
-            <li data-lang="en">Participant, NOIP 2024.</li>
+            <li data-lang="zh">团队「北语还能蒸」（队长刘雨薇、队员何瑞程），作品《拆到第二层》（竖屏 25 屏条漫）。</li>
+            <li data-lang="en">Team “Beiyu Hai Neng Zheng” (captain Liu Yuwei, member He Ruicheng), work “Dismantling to the Second Layer” (25-panel vertical comic).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>
+            <span data-lang="zh">2026 年「科创杯」大学生数学建模竞赛 — 国赛 · 壹等奖</span>
+            <span data-lang="en">2026 “Kechuang Cup” College Mathematical Modelling Competition — National First Prize</span>
+          </h3>
+          <span class="tl-badge">2026.11</span>
+        </div>
+        <div class="body">
+          <ul class="bul">
+            <li data-lang="zh">数模知识竞赛赛道；独立参赛，无指导老师；编号 KCBZJS202611053Yw2I。</li>
+            <li data-lang="en">Mathematical modelling knowledge competition track; individual entry, no advisor; ID KCBZJS202611053Yw2I.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>
+            <span data-lang="zh">2026「外研社·国才杯」英语组「四新」专项赛 — 银奖</span>
+            <span data-lang="en">2026 “FLTRP · ETIC Cup” English “Four New” Special Track — Silver Award</span>
+          </h3>
+          <span class="tl-badge">2026</span>
+        </div>
+        <div class="body">
+          <ul class="bul">
+            <li data-lang="zh">校赛，二人合作；编号 EAF26604Z23280014C。</li>
+            <li data-lang="en">University round, two-person team; ID EAF26604Z23280014C.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>
+            <span data-lang="zh">第五届全国大学生数据分析科普竞赛（理论赛）— 一等奖</span>
+            <span data-lang="en">5th National College Student Data Analysis Popular Science Competition (Theory) — First Prize</span>
+          </h3>
+          <span class="tl-badge">2026.10</span>
+        </div>
+        <div class="body">
+          <ul class="bul">
+            <li data-lang="zh">同期获数据分析专业技能证书。</li>
+            <li data-lang="en">Also received the Data Analysis Professional Skills Certificate.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>
+            <span data-lang="zh">洛谷 P5548 [BJ United Round #3]「押韵」— 全 AC</span>
+            <span data-lang="en">Luogu P5548 [BJ United Round #3] “Rhyme” — All Accepted</span>
+          </h3>
+          <span class="tl-badge">2026</span>
+        </div>
+        <div class="body">
+          <ul class="bul">
+            <li data-lang="zh">NOI/NOI+ 难度，全局通过率约 20%（587 次提交 / 118 次通过）；单位根过滤 + EGF，d = 6 的递推为全部难点。</li>
+            <li data-lang="en">NOI/NOI+ difficulty, ~20% global acceptance (587 submissions / 118 accepted); root-of-unity filtering + EGF, with the d = 6 recurrence as the main difficulty.</li>
           </ul>
         </div>
       </div>
@@ -648,6 +822,7 @@ html:not(.js) [data-lang="en"]{display:none !important}
             <span data-lang="zh">CCF 非专业级软件能力认证（CSP）</span>
             <span data-lang="en">Certified Software Professional (CSP)</span>
           </h3>
+          <span class="tl-badge">2022 – 2024</span>
         </div>
         <div class="body">
           <ul class="bul">
@@ -679,13 +854,139 @@ html:not(.js) [data-lang="en"]{display:none !important}
         </div>
       </div>
 
+      <div class="tl-item reveal">
+        <div class="tl-head">
+          <h3>
+            <span data-lang="zh">全国青少年信息学奥林匹克联赛（NOIP）</span>
+            <span data-lang="en">National Olympiad in Informatics in Provinces (NOIP)</span>
+          </h3>
+          <span class="tl-badge">2024</span>
+        </div>
+        <div class="body">
+          <ul class="bul">
+            <li data-lang="zh">NOIP 2024 参赛。</li>
+            <li data-lang="en">Participant, NOIP 2024.</li>
+          </ul>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- ==================== 05 研究兴趣 ==================== -->
-  <section id="research">
+  <!-- ==================== 05 认证 ==================== -->
+  <section id="certifications">
     <div class="sec-head">
       <span class="sec-num">05</span>
+      <h2 class="sec-title">
+        <span data-lang="zh">专业认证（节选）</span><span data-lang="en">Certifications (Selected)</span>
+      </h2>
+    </div>
+    <div class="certs">
+      <div class="cert reveal">
+        <h4><span data-lang="zh">达摩院 · 人工智能训练师（高级）</span><span data-lang="en">DAMO Academy · AI Trainer (Advanced)</span></h4>
+        <span class="when">2026.11</span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">Oracle Cloud Infrastructure · AI Foundations Associate</span><span data-lang="en">Oracle Cloud Infrastructure · AI Foundations Associate</span></h4>
+        <span class="when"><span data-lang="zh">2026.10（至 2028.10）</span><span data-lang="en">Oct 2026 (valid to Oct 2028)</span></span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">开放原子开源基金会 · OpenHarmony 工程师（初级）</span><span data-lang="en">OpenAtom Foundation · OpenHarmony Engineer (Junior)</span></h4>
+        <span class="when"><span data-lang="zh">2026.11（至 2028.11）</span><span data-lang="en">Nov 2026 (valid to Nov 2028)</span></span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">浪潮信息 × Datawhale · 大模型开发工程师（LLM Development Engineer）</span><span data-lang="en">Inspur × Datawhale · LLM Development Engineer</span></h4>
+        <span class="when">2026</span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">科大讯飞 × Datawhale · Prompt Engineer / Fine-tuning Engineer</span><span data-lang="en">iFlytek × Datawhale · Prompt Engineer / Fine-tuning Engineer</span></h4>
+        <span class="when">2026.10</span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">深圳证券交易所 · ETF 策略师（初级）</span><span data-lang="en">Shenzhen Stock Exchange · ETF Strategist (Junior)</span></h4>
+        <span class="when">2026.11</span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">中国民用航空局 · 轻型无人机安全操控理论培训合格（24 个月）</span><span data-lang="en">CAAC · Light UAV Safe Operation Theory Training (24 months)</span></h4>
+        <span class="when">2026.10</span>
+      </div>
+      <div class="cert reveal">
+        <h4><span data-lang="zh">英属哥伦比亚大学（UBC）CIRCA · Autism and Neurodiversity in Early Childcare</span><span data-lang="en">University of British Columbia (UBC) CIRCA · Autism and Neurodiversity in Early Childcare</span></h4>
+        <span class="when">2026.10</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 06 技能 ==================== -->
+  <section id="skills">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2 class="sec-title">
+        <span data-lang="zh">技能</span><span data-lang="en">Skills</span>
+      </h2>
+    </div>
+    <div class="skills">
+      <div class="skill reveal">
+        <h4><span data-lang="zh">编程与算法</span><span data-lang="en">Programming</span></h4>
+        <ul>
+          <li data-lang="zh">C++17（算法竞赛；单位根变换与生成函数）</li>
+          <li data-lang="en">C++17 (competitive programming; root-of-unity transforms &amp; generating functions)</li>
+          <li data-lang="zh">Python、JavaScript、PowerShell、LaTeX、Git</li>
+          <li data-lang="en">Python, JavaScript, PowerShell, LaTeX, Git</li>
+        </ul>
+      </div>
+      <div class="skill reveal">
+        <h4><span data-lang="zh">语音与音频</span><span data-lang="en">Speech &amp; Audio</span></h4>
+        <ul>
+          <li data-lang="zh">sherpa-onnx / Paraformer / Vosk / SenseVoice 集成</li>
+          <li data-lang="en">sherpa-onnx / Paraformer / Vosk / SenseVoice integration</li>
+          <li data-lang="zh">onnxruntime、GTCRN、WebRTC 与 WebSocket 流式传输</li>
+          <li data-lang="en">onnxruntime, GTCRN, WebRTC and WebSocket streaming</li>
+        </ul>
+      </div>
+      <div class="skill reveal">
+        <h4><span data-lang="zh">信号处理</span><span data-lang="en">Signal Processing</span></h4>
+        <ul>
+          <li data-lang="zh">端点检测（VAD）、响度归一化</li>
+          <li data-lang="en">Voice activity detection (VAD), loudness normalization</li>
+          <li data-lang="zh">判决引导维纳滤波（Ephraim–Malah）、自动增益控制、ZCR 判别</li>
+          <li data-lang="en">Decision-directed Wiener filtering (Ephraim–Malah), AGC, ZCR discrimination</li>
+        </ul>
+      </div>
+      <div class="skill reveal">
+        <h4><span data-lang="zh">文档自动化</span><span data-lang="en">Document Automation</span></h4>
+        <ul>
+          <li data-lang="zh">python-docx、Word COM、Markdown → DOCX / PDF 流水线</li>
+          <li data-lang="en">python-docx, Word COM, Markdown → DOCX / PDF pipelines</li>
+          <li data-lang="zh">LaTeX → MathML → OMML 公式链、OOXML 域与交叉引用</li>
+          <li data-lang="en">LaTeX → MathML → OMML equation chain, OOXML fields and cross-references</li>
+        </ul>
+      </div>
+      <div class="skill reveal">
+        <h4><span data-lang="zh">专业领域</span><span data-lang="en">Domain</span></h4>
+        <ul>
+          <li data-lang="zh">听力学基础与助听器验配原理（WDRC、NAL-NL2）</li>
+          <li data-lang="en">Audiology and hearing-aid fitting principles (WDRC, NAL-NL2)</li>
+          <li data-lang="zh">语音增强、降噪与流式语音交互</li>
+          <li data-lang="en">Speech enhancement, noise reduction and streaming voice interaction</li>
+        </ul>
+      </div>
+      <div class="skill reveal">
+        <h4><span data-lang="zh">语言</span><span data-lang="en">Languages</span></h4>
+        <ul>
+          <li data-lang="zh">中文（母语）</li>
+          <li data-lang="en">Chinese (native)</li>
+          <li data-lang="zh">英语（备考雅思中）</li>
+          <li data-lang="en">English (preparing for IELTS)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 07 研究兴趣 ==================== -->
+  <section id="research">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
       <h2 class="sec-title">
         <span data-lang="zh">研究兴趣</span><span data-lang="en">Research Interests</span>
       </h2>
@@ -693,16 +994,66 @@ html:not(.js) [data-lang="en"]{display:none !important}
     <div class="card reveal">
       <div class="body">
         <ul class="bul">
-          <li data-lang="zh"><strong>助听器场景的低延迟语音增强</strong> —— 在 10 ms 延迟预算内平衡降噪量与语音可懂度。</li>
-          <li data-lang="en"><strong>Low-latency speech enhancement for hearing aids</strong> — balancing noise suppression and intelligibility within a 10 ms budget.</li>
-          <li data-lang="zh"><strong>主动降噪与通透模式的融合</strong> —— 让降噪深度与环境感知连续可调，而非离散切换。</li>
-          <li data-lang="en"><strong>Fusion of active noise cancellation and transparency mode</strong> — continuous rather than discrete control between attenuation and awareness.</li>
-          <li data-lang="zh"><strong>数据驱动的个性化降噪</strong> —— 从电测听图预测用户偏好的降噪策略。</li>
-          <li data-lang="en"><strong>Data-driven personalised noise reduction</strong> — predicting preferred strategies from audiograms.</li>
+          <li data-lang="zh"><strong>流式语音前端</strong>：稳态响度归一化的不变性条件、因果约束下的端点检测，以及降噪与端点的先后次序如何改变阈值参照。</li>
+          <li data-lang="en"><strong>Streaming speech front ends</strong>: invariance conditions for settling loudness normalization, causality-constrained endpointing, and how the order of noise reduction and endpointing changes threshold references.</li>
+          <li data-lang="zh"><strong>汉语识别的错误形态与纠错边界</strong>：以声母、韵母、声调代价构造的音系距离，及其在不同信噪比下的失效点。</li>
+          <li data-lang="en"><strong>Error morphology and correction boundaries in Mandarin ASR</strong>: phonological distances built from initial, final and tone costs, and where they fail under different SNRs.</li>
+          <li data-lang="zh"><strong>听力学工程化</strong>：听力损失分级与助听器验配约束（WDRC、NAL-NL2 处方逻辑）如何转化为可计算的产品参数。</li>
+          <li data-lang="en"><strong>Audiology engineering</strong>: how hearing-loss grading and hearing-aid fitting constraints (WDRC, NAL-NL2 prescription logic) translate into computable product parameters.</li>
+          <li data-lang="zh"><strong>助听器场景的低延迟语音增强</strong>：在 10 ms 延迟预算内平衡降噪量与语音可懂度。</li>
+          <li data-lang="en"><strong>Low-latency speech enhancement for hearing aids</strong>: balancing noise suppression and intelligibility within a 10 ms budget.</li>
+          <li data-lang="zh"><strong>主动降噪与通透模式的融合</strong>：让降噪深度与环境感知连续可调，而非离散切换。</li>
+          <li data-lang="en"><strong>Fusion of active noise cancellation and transparency mode</strong>: continuous rather than discrete control between attenuation and awareness.</li>
+          <li data-lang="zh"><strong>数据驱动的个性化降噪</strong>：从电测听图预测用户偏好的降噪策略。</li>
+          <li data-lang="en"><strong>Data-driven personalised noise reduction</strong>: predicting preferred strategies from audiograms.</li>
         </ul>
       </div>
     </div>
   </section>
+
+  <!-- ==================== 08 创业与社会 ==================== -->
+  <section id="venture">
+    <div class="sec-head">
+      <span class="sec-num">08</span>
+      <h2 class="sec-title">
+        <span data-lang="zh">创业与社会经历</span><span data-lang="en">Entrepreneurship &amp; Service</span>
+      </h2>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">析言谛听（海南经济特区）科技有限公司 — 发起人</span>
+          <span data-lang="en">Xiyan Diting (Hainan) Technology Co., Ltd. — Founder</span>
+        </h3>
+        <span class="when"><span data-lang="zh">2026.11 注册</span><span data-lang="en">Registered Nov 2026</span></span>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">一人有限责任公司，主营听力学与语音技术；已确定 Dictysis（语言）、Audysis（听觉）、Ausculta（助听）三条产品线方向。</li>
+          <li data-lang="en">A one-person limited liability company focused on audiology and speech technology; three product lines defined: Dictysis (language), Audysis (hearing) and Ausculta (hearing aids).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <div class="row">
+        <h3>
+          <span data-lang="zh">科技志愿者（「科技新时代 志愿添光彩」科技志愿服务体系）</span>
+          <span data-lang="en">Science &amp; Technology Volunteer (Science New Era Volunteer Service System)</span>
+        </h3>
+      </div>
+      <div class="body">
+        <ul class="bul">
+          <li data-lang="zh">志愿者编号 469028001516234897。</li>
+          <li data-lang="en">Volunteer ID 469028001516234897.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="note reveal" data-lang="zh">以上条目均可提供证书原件、稿件编号或仓库地址以备核验。</div>
+  <div class="note reveal" data-lang="en">Certificates, manuscript IDs or repository links are available on request for verification.</div>
 
 </main>
 
@@ -710,8 +1061,8 @@ html:not(.js) [data-lang="en"]{display:none !important}
 <footer>
   <div class="foot-in">
     <span>
-      <span data-lang="zh">最后更新：2026 年 10 月</span>
-      <span data-lang="en">Last updated: October 2026</span>
+      <span data-lang="zh">最后更新：2026 年 12 月</span>
+      <span data-lang="en">Last updated: December 2026</span>
     </span>
     <span>
       <a href="https://github.com/eyru/personalweb" target="_blank" rel="noopener">
